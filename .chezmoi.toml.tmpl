@@ -1,0 +1,11 @@
+{{- $username   := promptStringOnce . "user_info.username"   "Username" -}}
+{{- $fullname   := promptStringOnce . "user_info.fullname"   "Full name" -}}
+{{- $email      := promptStringOnce . "user_info.email"      "Email address" -}}
+{{- $signingkey := promptStringOnce . "user_info.signingkey" "Git signing key" -}}
+{{- $sshKey     := promptStringOnce . "user_info.ssh_key"    "SSH public key for authorized_keys" -}}
+[data.user_info]
+    username = {{ $username | quote }}
+    fullname = {{ $fullname | quote }}
+    email = {{ $email | quote }}
+    signingkey = {{ $signingkey | quote }}
+    ssh_key = {{ $sshKey | quote }}

@@ -7,6 +7,10 @@ SAVEHIST=9000
 
 HISTFILE="${XDG_STATE_HOME}/zsh/history"
 
+# Generated completions (see .chezmoiscripts/run_onchange_after_zsh-completions.sh.tmpl).
+# Must be on fpath before oh-my-zsh runs compinit.
+fpath=("${ZDOTDIR}/completions" $fpath)
+
 # Standard oh-my-zsh Plugins
 plugins=(
   colorize cp debian

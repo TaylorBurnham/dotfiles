@@ -2,10 +2,10 @@ export GITHUB_USERNAME="TaylorBurnham"
 
 # 1Password Hooks
 if command -v op &>/dev/null; then
-  if [ -z "$SSH_CLIENT" ]; then
-    export SSH_AUTH_SOCK="~/.1password/agent.sock"
+  if [ -z "$SSH_CONNECTION" ]; then
+    export SSH_AUTH_SOCK="${HOME}/.1password/agent.sock"
   fi
-  source /home/taylor/.config/op/plugins.sh
+  source "${XDG_CONFIG_HOME:-$HOME/.config}/op/plugins.sh"
 fi
 
 # Editor

@@ -1,0 +1,11 @@
+#!{{ lookPath "bash" }}
+# Regenerate zsh completions into ~/.zsh/completions (added to fpath in oh-my-zsh-opts.zsh).
+# Kept out of ~/.oh-my-zsh because that external is exact and would delete them.
+# chezmoi: {{ .chezmoi.version.version }}
+set -eu
+dir="${HOME}/.zsh/completions"
+mkdir -p "$dir"
+chezmoi completion zsh --output="${dir}/_chezmoi"
+if command -v gitleaks >/dev/null 2>&1 || [ -x "${HOME}/.local/bin/gitleaks" ]; then
+  PATH="${HOME}/.local/bin:${PATH}" gitleaks completion zsh > "${dir}/_gitleaks"
+fi

@@ -1,0 +1,4 @@
+#!{{ lookPath "bash" }}
+# Re-runs only when .vimrc changes.
+# vimrc hash: {{ include "dot_vimrc" | sha256sum }}
+vim -es -u "${HOME}/.vimrc" +PluginInstall +qall || true
