@@ -1,0 +1,3 @@
+#!{{ lookPath "bash" }}
+# fonts hash: {{ include ".chezmoiexternals/fonts_external.toml" | sha256sum }}
+fc-cache -f "${HOME}/.local/share/fonts"

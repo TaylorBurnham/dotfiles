@@ -1,0 +1,22 @@
+#!{{ lookPath "bash" }}
+# Custom KDE global shortcuts. Only these keys are written; everything else in
+# kglobalshortcutsrc stays at KDE's defaults. New machines pick them up after
+# logging out and back in.
+# launcher hash: {{ include "private_dot_local/share/applications/net.local.1password-quick-access.desktop" | sha256sum }}
+command -v kwriteconfig6 >/dev/null 2>&1 || exit 0
+set -eu
+f=kglobalshortcutsrc
+
+# Values are: current shortcut, KDE default, action name.
+
+# Turn off Meta+arrow Quick Tile.
+kwriteconfig6 --file "$f" --group kwin --key "Window Quick Tile Top"    "none,Meta+Up,Quick Tile Window to the Top"
+kwriteconfig6 --file "$f" --group kwin --key "Window Quick Tile Bottom" "none,Meta+Down,Quick Tile Window to the Bottom"
+kwriteconfig6 --file "$f" --group kwin --key "Window Quick Tile Left"   "none,Meta+Left,Quick Tile Window to the Left"
+kwriteconfig6 --file "$f" --group kwin --key "Window Quick Tile Right"  "none,Meta+Right,Quick Tile Window to the Right"
+
+# 1Password Quick Access (launcher: ~/.local/share/applications/net.local.1password-quick-access.desktop).
+kwriteconfig6 --file "$f" --group services --group net.local.1password-quick-access.desktop --key _launch 'Meta+Ctrl+\'
+
+# Let KDE see the launcher file.
+command -v kbuildsycoca6 >/dev/null 2>&1 && kbuildsycoca6 >/dev/null 2>&1 || true

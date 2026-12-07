@@ -1,0 +1,11 @@
+# 1Password SSH agent: keys offered by ~/.1password/agent.sock.
+# Once this file exists, ONLY the keys listed here are offered.
+
+# Default: every key in the Personal vault (what the agent offered before this file).
+[[ssh-keys]]
+vault = "Personal"
+
+# UniFi device SSH key (see ~/.ssh/config.d/home).
+[[ssh-keys]]
+item = "Unifi Network - SSH"
+vault = "AAP"

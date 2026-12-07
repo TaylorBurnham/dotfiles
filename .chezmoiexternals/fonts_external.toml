@@ -14,3 +14,19 @@ type = "archive"
 url = "https://github.com/hikikomori82/osifont/archive/refs/tags/0.1.20230322.zip"
 stripComponents = 1
 include = ["**/**.ttf"]
+
+[".local/share/fonts/MesloLGS-NF/MesloLGS NF Regular.ttf"]
+type = "file"
+url = "https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Regular.ttf"
+
+[".local/share/fonts/MesloLGS-NF/MesloLGS NF Bold.ttf"]
+type = "file"
+url = "https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Bold.ttf"
+
+[".local/share/fonts/MesloLGS-NF/MesloLGS NF Italic.ttf"]
+type = "file"
+url = "https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Italic.ttf"
+
+[".local/share/fonts/MesloLGS-NF/MesloLGS NF Bold Italic.ttf"]
+type = "file"
+url = "https://github.com/romkatv/powerlevel10k-media/raw/master/MesloLGS%20NF%20Bold%20Italic.ttf"

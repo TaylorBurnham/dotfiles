@@ -1,7 +1,9 @@
 # Utilities
+# Terraform tracks the latest stable GitHub release (prereleases are skipped).
+{{- $tf := (gitHubLatestRelease "hashicorp/terraform").TagName | trimPrefix "v" }}
 [".local/bin/terraform"]
 type = "archive-file"
-url = "https://releases.hashicorp.com/terraform/1.7.3/terraform_1.7.3_linux_amd64.zip"
+url = "https://releases.hashicorp.com/terraform/{{ $tf }}/terraform_{{ $tf }}_{{ .chezmoi.os }}_{{ .chezmoi.arch }}.zip"
 path = "terraform"
 executable = true
 

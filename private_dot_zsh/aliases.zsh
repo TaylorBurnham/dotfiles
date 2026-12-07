@@ -8,6 +8,7 @@ alias mkdir='nocorrect mkdir -p -v'
 alias ln='nocorrect ln -v'
 alias ls='ls --color=auto'
 alias open='xdg-open'
+alias vi="vim"
 
 alias pbunzip2='pv -p -e -r -a -t "$1" | bunzip2'
 
