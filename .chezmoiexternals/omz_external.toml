@@ -1,24 +1,32 @@
-# omz Settings
+# oh-my-zsh and plugins: pinned to exact commits/tags with checksums, so no
+# upstream change runs in a shell until it is reviewed and bumped here.
+# To update: pick a new commit or tag, swap it into the URL, and set
+# checksum.sha256 to the output of: curl -fsSL <url> | sha256sum
+
 [".oh-my-zsh"]
 type = "archive"
-url = "https://github.com/ohmyzsh/ohmyzsh/archive/master.tar.gz"
+url = "https://github.com/ohmyzsh/ohmyzsh/archive/2dee1cb94f5221de0bc13f4f3fa3680d58207f9e.tar.gz"
+checksum.sha256 = "604404f7e2f9255350bc19da4e850b268a0581110ba34f8863ec1923d24ea051"
 exact = true
 stripComponents = 1
-refreshPeriod = "24h"
+
 [".oh-my-zsh/custom/plugins/zsh-syntax-highlighting"]
 type = "archive"
-url = "https://github.com/zsh-users/zsh-syntax-highlighting/archive/master.tar.gz"
+url = "https://github.com/zsh-users/zsh-syntax-highlighting/archive/e6683f20e5c38d3e5447f45845d04ddda75d0f23.tar.gz"
+checksum.sha256 = "6e8258a74e6f3cac03e1bb5ee72504bc4d819904e9aa742d62f60833168db265"
 exact = true
 stripComponents = 1
-refreshPeriod = "24h"
+
 [".oh-my-zsh/custom/plugins/zsh-completions"]
 type = "archive"
-url = "https://github.com/zsh-users/zsh-completions/archive/master.tar.gz"
+url = "https://github.com/zsh-users/zsh-completions/archive/b5956035a7307e7e0a87a2f2937ad9c715cca72e.tar.gz"
+checksum.sha256 = "ee9225d7d784d333e117163116c73b0ba1380d87a9a4125071b34cf05aeb2e05"
 exact = true
 stripComponents = 1
-refreshPeriod = "24h"
+
 [".oh-my-zsh/custom/themes/powerlevel10k"]
 type = "archive"
 url = "https://github.com/romkatv/powerlevel10k/archive/v1.20.0.tar.gz"
+checksum.sha256 = "d8187d44b697b3a37a8c4896678b4380e717cbf2850179529358348780a2d3d7"
 exact = true
 stripComponents = 1

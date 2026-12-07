@@ -1,12 +1,12 @@
-# Vim
+# Vim: pinned to exact commits with checksums (see omz_external.toml for how to update).
 [".vim/bundle/Vundle.vim"]
 type = "archive"
-url = "https://github.com/VundleVim/Vundle.vim/archive/master.tar.gz"
+url = "https://github.com/VundleVim/Vundle.vim/archive/5548a1a937d4e72606520c7484cd384e6c76b565.tar.gz"
+checksum.sha256 = "0bda2b73dd87eeb4d6d80beb35af8571b185c634b3845cf7b6a484aef65eb12d"
 exact = true
 stripComponents = 1
-refreshPeriod = "168h"
 
 [".vim/colors/solarized.vim"]
 type = "file"
-url = "https://raw.githubusercontent.com/altercation/vim-colors-solarized/master/colors/solarized.vim"
-refreshPeriod = "168h"
+url = "https://raw.githubusercontent.com/altercation/vim-colors-solarized/528a59f26d12278698bb946f8fb82a63711eec21/colors/solarized.vim"
+checksum.sha256 = "8b6360751f48206bf4b0a44dd2feb9c48af656f2662e5bf62b47ebb87c277004"

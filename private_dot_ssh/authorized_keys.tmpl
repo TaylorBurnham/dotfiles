@@ -1,4 +1,7 @@
-{{ range gitHubKeys "TaylorBurnham" -}}
-{{ .Key }}
-{{ end -}}
+{{- /*
+  Trusted SSH keys for logging in to this machine.
+  GitHub account keys (gitHubKeys) are no longer trusted: anyone who could add
+  a key to the GitHub account would have had access here.
+  TODO: move to keys tagged in 1Password.
+*/ -}}
 {{ .user_info.ssh_key }}
